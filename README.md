@@ -33,6 +33,7 @@
 ##### 💻 Projects:
 
 ###### Mobile
+- [_TalkbackDeveloperUtil_](https://github.com/chris-prenissl/TalkbackDeveloperUtil): _Kotlin Multiplatform_ | _Compose Multiplatform_ | _Koin_ | _adb_ | _TalkBack_ | _MCP_ | _Java_ | _Talkback_
 - [_Game Finder_](https://github.com/chris-prenissl/game_finder): _Flutter_ | _Dart_ | _gemini ai_ | _bloc_ | _http_ | _hive_ | _go_router_
 - [_Trophy_Journey_](https://github.com/chris-prenissl/trophy_journey): _Flutter_ | _Dart_ | _Sony_PlayStation_API_ | _ChangeNotifier_ | _InheritedNotifier_ 
 - [_Hygiene Lab Companion_](https://github.com/chris-prenissl/hygiene-lab-companion): _Android_ | _Jetpack Compose_ | _Firebase App Distribution_ | _FireStore_ | _adaptive layouts_
