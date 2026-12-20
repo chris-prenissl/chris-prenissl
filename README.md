@@ -25,6 +25,7 @@
  🎮 _Unity_: C#, Custom Editor Tooling, Mobile Graphics Performance<br>
  💬 _Teamwork_: Scrum, multi professional team<br>
  🔐 _Security_&_Privacy: OWASP MASVS, Firebase App Check
+ 🎗️ _Accessibility_: Talkback, VoiceOver, Flutter Tooling
 
 ##### 🏛️ Education:
 - Bachelor's Degree in Computer Science 
